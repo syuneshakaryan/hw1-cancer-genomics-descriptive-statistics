@@ -21,7 +21,3 @@ Tables, interpretation answers, and graphs are saved inside the notebooks and ca
 - **Lung drivers:** 733 tumors tested for 10 oncogenic drivers, recorded as one mutually exclusive category per row, including no-detected-driver and multiple-gene categories. Actual workbook tab: `3_Lung_drivers`.
 
 **No dataset files are included.** Printed patient-level input tables are removed from saved outputs; aggregate results and the requested graphical results remain. The data-upload instructions do not download or publish a dataset.
-
-## Code preservation and report alignment
-
-Every original code cell from the supplied combined Colab notebook is preserved unchanged. Original cells carry the `original-code` tag. Supplemental cells are marked `supplemental-pdf-alignment`: they add imports needed by a standalone notebook, individual ERBB2 points, the TMB frequency table with the PDF's 14-unit bins, and the TMB histogram without the threshold line. The original TMB threshold plot appears under Task 5. The original 20-unit frequency table is retained and explicitly distinguished from the PDF-matching table. Answers follow the final report's task headings and wording. Problem 3 retains the assignment's numbering: 2, 3, 4, 5, and 7.
